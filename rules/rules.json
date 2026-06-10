@@ -1,0 +1,8 @@
+{
+  "dos_threshold": 100,
+  "port_scan_threshold": 20,
+  "brute_force_threshold": 10,
+  "blocked_ips": [],
+  "allowed_ips": ["127.0.0.1"],
+  "monitored_ports": [22, 80, 443, 3306, 8080, 24]
+}
